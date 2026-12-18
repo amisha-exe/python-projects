@@ -22,6 +22,9 @@ A fun Python project that can **encode** and **decode** secret messages!
 
 This is a simple Python-based quiz game inspired by the famous show Kaun Banega Crorepati.
 
+## *Speech to text conversion*
+speech to Text: Converts voice input into text using SpeechRecognition.
+
 🚀 Features
 Multiple choice questions
 Score tracking
